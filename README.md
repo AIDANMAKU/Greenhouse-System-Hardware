@@ -8,4 +8,4 @@ but it should work just aswell with the FC-28
 
 
 TO include support over wifi via mobile phone in coming commits
-
+Included Esp32 ReactJs support app
