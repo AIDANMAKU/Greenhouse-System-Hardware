@@ -17,8 +17,6 @@ float currentMoistureLevel;
 float moisture;
 String state = ""; 
 
-
-
 bool relayState = false;
 bool waterOK = false;
 
@@ -80,8 +78,6 @@ void setup(){
   digitalWrite(RELAY_PIN, LOW);
   pinMode(WATER_SENSOR_PIN, INPUT_PULLUP); // Internal pull-up, active LOW
 
-
-
   // Starting up Essential Services
   Serial.begin(9600);
   dht.begin(); // Starting DHT services
@@ -112,6 +108,7 @@ void setup(){
   lcd.clear();
 
 }
+
 void waterplant(){
 
     if (waterOK) {
